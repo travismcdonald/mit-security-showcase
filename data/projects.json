@@ -1,0 +1,266 @@
+{
+  "top20": [
+    {
+      "rank": 1,
+      "full_name": "trimstray/the-book-of-secret-knowledge",
+      "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
+      "stars": 214828,
+      "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+      "why": "A giant operator reference. It saves time in incident response, admin work, and security research because the useful stuff is already curated.",
+      "category": "reference"
+    },
+    {
+      "rank": 2,
+      "full_name": "sherlock-project/sherlock",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "stars": 80967,
+      "description": "Hunt down social media accounts by username across social networks",
+      "why": "Fast OSINT for identity discovery, fraud checks, and target research. It is widely useful because username matching is a cheap first pass in investigations.",
+      "category": "osint"
+    },
+    {
+      "rank": 3,
+      "full_name": "swisskyrepo/PayloadsAllTheThings",
+      "url": "https://github.com/swisskyrepo/PayloadsAllTheThings",
+      "stars": 76873,
+      "description": "A list of useful payloads and bypass for Web Application Security and Pentest/CTF",
+      "why": "Still one of the best practical payload references for web testing, bug bounty work, and defensive validation.",
+      "category": "web-pentest"
+    },
+    {
+      "rank": 4,
+      "full_name": "danielmiessler/SecLists",
+      "url": "https://github.com/danielmiessler/SecLists",
+      "stars": 70215,
+      "description": "The security tester's companion.",
+      "why": "Essential wordlists and test data. This is foundational infrastructure for enumeration, fuzzing, and QA security checks.",
+      "category": "wordlists"
+    },
+    {
+      "rank": 5,
+      "full_name": "mitmproxy/mitmproxy",
+      "url": "https://github.com/mitmproxy/mitmproxy",
+      "stars": 43069,
+      "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
+      "why": "The clearest way to inspect and manipulate HTTP traffic. It is invaluable for API debugging and traffic analysis.",
+      "category": "proxy"
+    },
+    {
+      "rank": 6,
+      "full_name": "Lissy93/web-check",
+      "url": "https://github.com/Lissy93/web-check",
+      "stars": 32786,
+      "description": "All-in-one OSINT tool for analysing any website",
+      "why": "Great quick-look recon for a target domain. Useful when you want exposure, metadata, and surface-area clues in one place.",
+      "category": "osint"
+    },
+    {
+      "rank": 7,
+      "full_name": "StevenBlack/hosts",
+      "url": "https://github.com/StevenBlack/hosts",
+      "stars": 30199,
+      "description": "Consolidating and extending hosts files from several well-curated sources.",
+      "why": "Simple privacy and malware-blocking value. Useful as a lightweight defensive control on endpoints and homelabs.",
+      "category": "defense"
+    },
+    {
+      "rank": 8,
+      "full_name": "projectdiscovery/nuclei",
+      "url": "https://github.com/projectdiscovery/nuclei",
+      "stars": 27896,
+      "description": "Fast, customizable vulnerability scanner powered by the global security community.",
+      "why": "One of the strongest practical scanners for modern attack-surface validation. Huge leverage for defenders and testers.",
+      "category": "scanner"
+    },
+    {
+      "rank": 9,
+      "full_name": "OpenZeppelin/openzeppelin-contracts",
+      "url": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+      "stars": 27045,
+      "description": "OpenZeppelin Contracts is a library for secure smart contract development.",
+      "why": "If you touch Solidity, this is the sane starting point. It reduces common smart-contract mistakes and raises the security baseline.",
+      "category": "smart-contracts"
+    },
+    {
+      "rank": 10,
+      "full_name": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "stars": 25930,
+      "description": "Find secrets with Gitleaks.",
+      "why": "A high-value secret scanner for CI and repo hygiene. This directly prevents credential leaks and incident response pain.",
+      "category": "secrets"
+    },
+    {
+      "rank": 11,
+      "full_name": "The-Art-of-Hacking/h4cker",
+      "url": "https://github.com/The-Art-of-Hacking/h4cker",
+      "stars": 25961,
+      "description": "Thousands of resources related to ethical hacking, DFIR, AI security, exploit development, reverse engineering, and more.",
+      "why": "Breadth monster. It is one of the best single-repo overviews of the security learning and tooling landscape, including AI security.",
+      "category": "reference"
+    },
+    {
+      "rank": 12,
+      "full_name": "shieldfy/API-Security-Checklist",
+      "url": "https://github.com/shieldfy/API-Security-Checklist",
+      "stars": 23208,
+      "description": "Checklist of the most important security countermeasures when designing, testing, and releasing your API.",
+      "why": "Excellent for release gates and design reviews. It is the kind of checklist that prevents embarrassing API mistakes.",
+      "category": "appsec"
+    },
+    {
+      "rank": 13,
+      "full_name": "drduh/macOS-Security-and-Privacy-Guide",
+      "url": "https://github.com/drduh/macOS-Security-and-Privacy-Guide",
+      "stars": 22409,
+      "description": "Community guide to securing and improving privacy on macOS.",
+      "why": "Very practical for hardening a Mac-based operator workstation. Useful for reducing local exposure and data leakage.",
+      "category": "hardening"
+    },
+    {
+      "rank": 14,
+      "full_name": "twpayne/chezmoi",
+      "url": "https://github.com/twpayne/chezmoi",
+      "stars": 19114,
+      "description": "Manage your dotfiles across multiple diverse machines, securely.",
+      "why": "A quiet but important security tool. Repeatable dotfiles make hardened workstation builds easier to preserve.",
+      "category": "ops"
+    },
+    {
+      "rank": 15,
+      "full_name": "smicallef/spiderfoot",
+      "url": "https://github.com/smicallef/spiderfoot",
+      "stars": 17401,
+      "description": "SpiderFoot automates OSINT for threat intelligence and mapping your attack surface.",
+      "why": "Automated OSINT and external surface mapping with real utility in threat intel and due diligence.",
+      "category": "osint"
+    },
+    {
+      "rank": 16,
+      "full_name": "slackhq/nebula",
+      "url": "https://github.com/slackhq/nebula",
+      "stars": 17213,
+      "description": "A scalable overlay networking tool with a focus on performance, simplicity and security.",
+      "why": "Strong for secure internal networking and isolated access paths. Useful when you need private connectivity without fuss.",
+      "category": "networking"
+    },
+    {
+      "rank": 17,
+      "full_name": "sundowndev/hacker-roadmap",
+      "url": "https://github.com/sundowndev/hacker-roadmap",
+      "stars": 15218,
+      "description": "A collection of hacking tools, resources and references to practice ethical hacking.",
+      "why": "A decent learning path and orientation map for new operators. Less technical depth than the top tools, but still useful.",
+      "category": "learning"
+    },
+    {
+      "rank": 18,
+      "full_name": "ffuf/ffuf",
+      "url": "https://github.com/ffuf/ffuf",
+      "stars": 15894,
+      "description": "Fast web fuzzer written in Go.",
+      "why": "A must-have for directory discovery and content fuzzing. It is fast, practical, and widely trusted.",
+      "category": "fuzzer"
+    },
+    {
+      "rank": 19,
+      "full_name": "farhanashrafdev/90DaysOfCyberSecurity",
+      "url": "https://github.com/farhanashrafdev/90DaysOfCyberSecurity",
+      "stars": 14483,
+      "description": "A 90-day cybersecurity study plan with resources and materials.",
+      "why": "Useful for onboarding and skill-building. It is a learning accelerator more than an operator tool.",
+      "category": "learning"
+    },
+    {
+      "rank": 20,
+      "full_name": "projectdiscovery/httpx",
+      "url": "https://github.com/projectdiscovery/httpx",
+      "stars": 9806,
+      "description": "Fast and multi-purpose HTTP toolkit.",
+      "why": "Great for large-scale probing and recon pipelines. It is the glue that makes a lot of security automation faster.",
+      "category": "probe"
+    }
+  ],
+  "ai_security": [
+    {
+      "rank": 1,
+      "full_name": "microsoft/PyRIT",
+      "url": "https://github.com/microsoft/PyRIT",
+      "stars": 3685,
+      "why": "The clearest practical framework here for red-teaming generative AI systems. It helps test jailbreaks, prompt injection, and model-safety failures in a structured way.",
+      "impact": "highest"
+    },
+    {
+      "rank": 2,
+      "full_name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "stars": 8056,
+      "why": "A very aggressive bridge between AI agents and real pentesting tools. Important because it makes agentic security automation tangible, not theoretical.",
+      "impact": "highest"
+    },
+    {
+      "rank": 3,
+      "full_name": "anthropics/claude-code-security-review",
+      "url": "https://github.com/anthropics/claude-code-security-review",
+      "stars": 4244,
+      "why": "A practical security review workflow for AI-assisted coding. Valuable because it tries to catch issues before bad code ships.",
+      "impact": "high"
+    },
+    {
+      "rank": 4,
+      "full_name": "cyproxio/mcp-for-security",
+      "url": "https://github.com/cyproxio/mcp-for-security",
+      "stars": 606,
+      "why": "Turns security tools into MCP endpoints for AI workflows. Useful for wiring model-driven agents into actual testing capabilities.",
+      "impact": "high"
+    },
+    {
+      "rank": 5,
+      "full_name": "FuzzingLabs/mcp-security-hub",
+      "url": "https://github.com/FuzzingLabs/mcp-security-hub",
+      "stars": 521,
+      "why": "A growing security-tool bridge for AI assistants. Valuable because it normalizes safe tooling access instead of ad-hoc scripting.",
+      "impact": "high"
+    },
+    {
+      "rank": 6,
+      "full_name": "slowmist/MCP-Security-Checklist",
+      "url": "https://github.com/slowmist/MCP-Security-Checklist",
+      "stars": 825,
+      "why": "A checklist for the MCP layer itself. Important because agent integrations need hardening before they become a liability.",
+      "impact": "high"
+    },
+    {
+      "rank": 7,
+      "full_name": "GoPlusSecurity/agentguard",
+      "url": "https://github.com/GoPlusSecurity/agentguard",
+      "stars": 387,
+      "why": "Guardrails for AI agents, including blocking malicious skills and reducing leaks. This is the right idea for production agent safety.",
+      "impact": "high"
+    },
+    {
+      "rank": 8,
+      "full_name": "GH05TCREW/pentestagent",
+      "url": "https://github.com/GH05TCREW/pentestagent",
+      "stars": 1981,
+      "why": "An AI agent framework for black-box security testing. Useful as an example of what security automation looks like when the model can orchestrate tools.",
+      "impact": "high"
+    },
+    {
+      "rank": 9,
+      "full_name": "samugit83/redamon",
+      "url": "https://github.com/samugit83/redamon",
+      "stars": 1749,
+      "why": "Agentic red-team automation from recon to exploitation. Important as a sign of where autonomous offensive workflows are heading.",
+      "impact": "medium"
+    },
+    {
+      "rank": 10,
+      "full_name": "Azure/Security-Copilot",
+      "url": "https://github.com/Azure/Security-Copilot",
+      "stars": 623,
+      "why": "Sample code and integration ideas for AI-powered defender workflows. Worth watching for how big vendors shape the category.",
+      "impact": "medium"
+    }
+  ]
+}
